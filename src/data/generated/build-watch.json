@@ -1,6 +1,6 @@
 {
   "latestBuild": 12303,
-  "checkedAt": "2026-11-27T17:40:06.345Z",
+  "checkedAt": "2026-11-29T16:31:28.925Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -214,14 +214,7 @@
     "ottomans": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": [
-        {
-          "title": "Ottoman Team Guide (Land)",
-          "author": "saintjarvis",
-          "url": "https://aoe4guides.com/builds/LE9W78h2SbeOY8kdBhm2",
-          "updated": "2026-11-19"
-        }
-      ]
+      "fresh": []
     },
     "rus": {
       "checkedBuild": 11308,
@@ -271,7 +264,15 @@
     "sengoku_daimyo": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": []
+      "fresh": [
+        {
+          "title": "3 Yatai Opener -> Feudal Aggression [VortiX]",
+          "author": "skiv",
+          "url": "https://aoe4guides.com/builds/TP8Oqm5WWuqttETy57Ve",
+          "video": "https://www.youtube.com/watch?v=yEqKNVfzBXg",
+          "updated": "2026-11-24"
+        }
+      ]
     },
     "tughlaq_dynasty": {
       "checkedBuild": 11308,
