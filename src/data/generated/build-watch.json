@@ -1,6 +1,6 @@
 {
   "latestBuild": 12303,
-  "checkedAt": "2026-11-29T16:31:28.925Z",
+  "checkedAt": "2026-11-30T20:32:06.361Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -136,6 +136,12 @@
           "url": "https://aoe4guides.com/builds/T6V0f26upw94riMLkajV",
           "video": "https://www.youtube.com/watch?v=0_DcTxTqB7I",
           "updated": "2026-11-08"
+        },
+        {
+          "title": "Japanese - Fast Castle",
+          "author": "BAD CAT IRL",
+          "url": "https://aoe4guides.com/builds/8Ygw0ReVubASPtPGFles",
+          "updated": "2026-11-26"
         }
       ]
     },
