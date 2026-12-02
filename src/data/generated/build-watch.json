@@ -1,6 +1,6 @@
 {
-  "latestBuild": 12303,
-  "checkedAt": "2026-11-30T20:32:06.361Z",
+  "latestBuild": 12388,
+  "checkedAt": "2026-12-02T05:00:27.199Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -25,17 +25,17 @@
       "stale": true,
       "fresh": [
         {
-          "title": "FAST AGE 3 BUILD ORDER (BY JEANDO)",
-          "author": "Xodus",
-          "url": "https://aoe4guides.com/builds/C7fezED7QStFUtiOHtJf",
-          "video": "https://www.youtube.com/watch?v=WgbD_9c2nIo",
-          "updated": "2026-11-13"
-        },
-        {
           "title": "BYZANTIN 2 TC 5 citern FR",
           "author": "GAMREEP",
           "url": "https://aoe4guides.com/builds/SiCxtSbLsTvjLmG2xJ8t",
           "updated": "2026-11-11"
+        },
+        {
+          "title": "FAST AGE 3 BUILD ORDER (BY JEANDO)",
+          "author": "Xodus",
+          "url": "https://aoe4guides.com/builds/1qhJag8YWrHfoYlgCerO",
+          "video": "https://www.youtube.com/watch?v=WgbD_9c2nIo",
+          "updated": "2026-11-13"
         }
       ]
     },
@@ -71,6 +71,13 @@
           "author": "mistiyos",
           "url": "https://aoe4guides.com/builds/JI2UsEut9ZpF8PPwDUKE",
           "updated": "2026-11-18"
+        },
+        {
+          "title": "French Fast Wheelbarrow Knights",
+          "author": "green__grove",
+          "url": "https://aoe4guides.com/builds/YVcItB749FLN46Nch17V",
+          "video": "https://www.youtube.com/watch?v=NoD2EgOtENs",
+          "updated": "2026-11-27"
         }
       ]
     },
@@ -118,11 +125,11 @@
           "updated": "2026-11-02"
         },
         {
-          "title": "HOL 1 Manor Feudal Units Spam",
-          "author": "LMB",
-          "url": "https://aoe4guides.com/builds/NmPzlDan1yiWJmGz1Dys",
-          "video": "https://www.youtube.com/watch?v=w16nLsWBjxo",
-          "updated": "2026-11-02"
+          "title": "Lancaster Castle Cheese (Swaggy Professor)",
+          "author": "Spinosnorus",
+          "url": "https://aoe4guides.com/builds/xT4lk61plIzPr8mVqvAC",
+          "video": "https://www.youtube.com/watch?v=wWpDPS01o0M",
+          "updated": "2026-11-26"
         }
       ]
     },
@@ -232,12 +239,6 @@
           "url": "https://aoe4guides.com/builds/s1n1G6EnwWpVDkUAIrPQ",
           "video": "https://www.youtube.com/watch?v=Nl84Zk6Muvw",
           "updated": "2026-11-12"
-        },
-        {
-          "title": "Rus S14 4:50 2TC",
-          "author": "Mango",
-          "url": "https://aoe4guides.com/builds/1WQbmsPAmsl3CNmLFJd7",
-          "updated": "2026-11-10"
         }
       ]
     },
@@ -253,17 +254,17 @@
           "updated": "2026-11-05"
         },
         {
-          "title": "Dark Age Cattle Boom - 2TC",
-          "author": "Mango",
-          "url": "https://aoe4guides.com/builds/UKoPjtsbOrfRwydUySsG",
-          "updated": "2026-10-31"
-        },
-        {
           "title": "New Player Guide to Scots",
           "author": "Shaada",
           "url": "https://aoe4guides.com/builds/votoiVwKyd52EJHcCAdv",
           "video": "https://www.youtube.com/watch?v=jaGrcoaU5eI",
           "updated": "2026-11-12"
+        },
+        {
+          "title": "Dark Age Cattle Boom - 2TC",
+          "author": "Mango",
+          "url": "https://aoe4guides.com/builds/UKoPjtsbOrfRwydUySsG",
+          "updated": "2026-10-31"
         }
       ]
     },
