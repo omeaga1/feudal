@@ -1,6 +1,6 @@
 {
   "latestBuild": 12388,
-  "checkedAt": "2026-12-02T05:00:27.199Z",
+  "checkedAt": "2026-12-03T09:27:35.095Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -25,17 +25,17 @@
       "stale": true,
       "fresh": [
         {
-          "title": "BYZANTIN 2 TC 5 citern FR",
-          "author": "GAMREEP",
-          "url": "https://aoe4guides.com/builds/SiCxtSbLsTvjLmG2xJ8t",
-          "updated": "2026-11-11"
-        },
-        {
           "title": "FAST AGE 3 BUILD ORDER (BY JEANDO)",
           "author": "Xodus",
           "url": "https://aoe4guides.com/builds/1qhJag8YWrHfoYlgCerO",
           "video": "https://www.youtube.com/watch?v=WgbD_9c2nIo",
           "updated": "2026-11-13"
+        },
+        {
+          "title": "BYZANTIN 2 TC 5 citern FR",
+          "author": "GAMREEP",
+          "url": "https://aoe4guides.com/builds/SiCxtSbLsTvjLmG2xJ8t",
+          "updated": "2026-11-11"
         }
       ]
     },
@@ -118,18 +118,18 @@
           "updated": "2026-11-02"
         },
         {
-          "title": "HOL 1 Manor 2 TC",
-          "author": "LMB",
-          "url": "https://aoe4guides.com/builds/6ibcly2m719buRkQ4lo8",
-          "video": "https://www.youtube.com/watch?v=2p50fdqe5IE",
-          "updated": "2026-11-02"
-        },
-        {
           "title": "Lancaster Castle Cheese (Swaggy Professor)",
           "author": "Spinosnorus",
           "url": "https://aoe4guides.com/builds/xT4lk61plIzPr8mVqvAC",
           "video": "https://www.youtube.com/watch?v=wWpDPS01o0M",
           "updated": "2026-11-26"
+        },
+        {
+          "title": "HOL 1 Manor 2 TC",
+          "author": "LMB",
+          "url": "https://aoe4guides.com/builds/6ibcly2m719buRkQ4lo8",
+          "video": "https://www.youtube.com/watch?v=2p50fdqe5IE",
+          "updated": "2026-11-02"
         }
       ]
     },
