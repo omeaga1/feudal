@@ -1,6 +1,6 @@
 {
   "latestBuild": 12388,
-  "checkedAt": "2026-12-04T16:25:51.096Z",
+  "checkedAt": "2026-12-05T16:36:58.499Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -111,18 +111,18 @@
       "stale": true,
       "fresh": [
         {
-          "title": "HOL 1 Manor FC",
-          "author": "LMB",
-          "url": "https://aoe4guides.com/builds/foGVfcFxPwolz7ELPcA3",
-          "video": "https://www.youtube.com/watch?v=Lkf9Ojbvp4o",
-          "updated": "2026-11-02"
-        },
-        {
           "title": "Lancaster Castle Cheese (Swaggy Professor)",
           "author": "Spinosnorus",
           "url": "https://aoe4guides.com/builds/xT4lk61plIzPr8mVqvAC",
           "video": "https://www.youtube.com/watch?v=wWpDPS01o0M",
           "updated": "2026-11-26"
+        },
+        {
+          "title": "HOL 1 Manor FC",
+          "author": "LMB",
+          "url": "https://aoe4guides.com/builds/foGVfcFxPwolz7ELPcA3",
+          "video": "https://www.youtube.com/watch?v=Lkf9Ojbvp4o",
+          "updated": "2026-11-02"
         },
         {
           "title": "HOL 1 Manor 2 TC",
@@ -138,17 +138,17 @@
       "stale": true,
       "fresh": [
         {
+          "title": "Japanese - Fast Castle",
+          "author": "BAD CAT IRL",
+          "url": "https://aoe4guides.com/builds/8Ygw0ReVubASPtPGFles",
+          "updated": "2026-11-26"
+        },
+        {
           "title": "Fast Bannerman Into Horsemen/Yumi ",
           "author": "Ehounds",
           "url": "https://aoe4guides.com/builds/T6V0f26upw94riMLkajV",
           "video": "https://www.youtube.com/watch?v=0_DcTxTqB7I",
           "updated": "2026-11-08"
-        },
-        {
-          "title": "Japanese - Fast Castle",
-          "author": "BAD CAT IRL",
-          "url": "https://aoe4guides.com/builds/8Ygw0ReVubASPtPGFles",
-          "updated": "2026-11-26"
         }
       ]
     },
@@ -210,7 +210,15 @@
     "mongols": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": []
+      "fresh": [
+        {
+          "title": "Copy - 4:30 Feudal Rush Mongol",
+          "author": "Lorde Ly",
+          "url": "https://aoe4guides.com/builds/ALGIbwqnF3QtIgPjYvmH",
+          "video": "https://www.youtube.com/watch?v=vn52vRaBJnU",
+          "updated": "2026-12-02"
+        }
+      ]
     },
     "order_of_the_dragon": {
       "checkedBuild": 11308,
@@ -227,7 +235,14 @@
     "ottomans": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": []
+      "fresh": [
+        {
+          "title": "Ottoman Team Guide (Land)",
+          "author": "saintjarvis",
+          "url": "https://aoe4guides.com/builds/LE9W78h2SbeOY8kdBhm2",
+          "updated": "2026-12-03"
+        }
+      ]
     },
     "rus": {
       "checkedBuild": 11308,
@@ -247,6 +262,12 @@
       "stale": true,
       "fresh": [
         {
+          "title": "Dark Age Cattle Boom - 2TC",
+          "author": "Mango",
+          "url": "https://aoe4guides.com/builds/UKoPjtsbOrfRwydUySsG",
+          "updated": "2026-10-31"
+        },
+        {
           "title": " The Only SCOTS Build You'll Need To Get Conqueror",
           "author": "Pavani",
           "url": "https://aoe4guides.com/builds/ccVjKpIlNutx5DqzpGPM",
@@ -259,12 +280,6 @@
           "url": "https://aoe4guides.com/builds/votoiVwKyd52EJHcCAdv",
           "video": "https://www.youtube.com/watch?v=jaGrcoaU5eI",
           "updated": "2026-11-12"
-        },
-        {
-          "title": "Dark Age Cattle Boom - 2TC",
-          "author": "Mango",
-          "url": "https://aoe4guides.com/builds/UKoPjtsbOrfRwydUySsG",
-          "updated": "2026-10-31"
         }
       ]
     },
@@ -328,6 +343,13 @@
           "author": "Gissa777",
           "url": "https://aoe4guides.com/builds/fbXTFZVI8H5qigmkix0J",
           "updated": "2026-11-09"
+        },
+        {
+          "title": "Vortix' Zhu Xi's Legacy build.",
+          "author": "JayJay",
+          "url": "https://aoe4guides.com/builds/eELtBarwSz3XWA9oekBn",
+          "video": "https://www.youtube.com/watch?v=LwC2qsGVxJ4",
+          "updated": "2026-11-29"
         }
       ]
     }
