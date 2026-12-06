@@ -1,6 +1,6 @@
 {
   "latestBuild": 12388,
-  "checkedAt": "2026-12-05T16:36:58.499Z",
+  "checkedAt": "2026-12-06T16:37:18.757Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -333,6 +333,13 @@
       "stale": true,
       "fresh": [
         {
+          "title": "Vortix' Zhu Xi's Legacy build.",
+          "author": "JayJay",
+          "url": "https://aoe4guides.com/builds/eELtBarwSz3XWA9oekBn",
+          "video": "https://www.youtube.com/watch?v=LwC2qsGVxJ4",
+          "updated": "2026-11-29"
+        },
+        {
           "title": "zhu xi no pro scouts all in",
           "author": "mrpinstripesuit",
           "url": "https://aoe4guides.com/builds/3IsD9WKQYqBQflWkSyZN",
@@ -343,13 +350,6 @@
           "author": "Gissa777",
           "url": "https://aoe4guides.com/builds/fbXTFZVI8H5qigmkix0J",
           "updated": "2026-11-09"
-        },
-        {
-          "title": "Vortix' Zhu Xi's Legacy build.",
-          "author": "JayJay",
-          "url": "https://aoe4guides.com/builds/eELtBarwSz3XWA9oekBn",
-          "video": "https://www.youtube.com/watch?v=LwC2qsGVxJ4",
-          "updated": "2026-11-29"
         }
       ]
     }
