@@ -1,6 +1,6 @@
 {
   "latestBuild": 12388,
-  "checkedAt": "2026-12-07T21:02:04.739Z",
+  "checkedAt": "2026-12-08T19:47:44.069Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -67,17 +67,17 @@
       "stale": true,
       "fresh": [
         {
+          "title": "FRENCH 3:40 HARRAS AND GET SECOND TC ALWAYS WIN",
+          "author": "mistiyos",
+          "url": "https://aoe4guides.com/builds/JI2UsEut9ZpF8PPwDUKE",
+          "updated": "2026-11-18"
+        },
+        {
           "title": "French Fast Wheelbarrow Knights",
           "author": "green__grove",
           "url": "https://aoe4guides.com/builds/YVcItB749FLN46Nch17V",
           "video": "https://www.youtube.com/watch?v=NoD2EgOtENs",
           "updated": "2026-11-27"
-        },
-        {
-          "title": "FRENCH 3:40 HARRAS AND GET SECOND TC ALWAYS WIN",
-          "author": "mistiyos",
-          "url": "https://aoe4guides.com/builds/JI2UsEut9ZpF8PPwDUKE",
-          "updated": "2026-11-18"
         }
       ]
     },
