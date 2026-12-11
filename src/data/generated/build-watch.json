@@ -1,6 +1,6 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2026-12-09T22:46:30.275Z",
+  "checkedAt": "2026-12-11T00:42:17.403Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -32,9 +32,10 @@
           "updated": "2026-11-13"
         },
         {
-          "title": "BYZANTIN 2 TC 5 citern FR",
+          "title": "BO FAST ÂGE 3 FR (BY JEANDO)",
           "author": "GAMREEP",
-          "url": "https://aoe4guides.com/builds/SiCxtSbLsTvjLmG2xJ8t",
+          "url": "https://aoe4guides.com/builds/KzUx5Uhr54VsrRy7SlrG",
+          "video": "https://www.youtube.com/watch?v=WgbD_9c2nIo",
           "updated": "2026-11-11"
         }
       ]
@@ -60,24 +61,32 @@
     "english": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": []
+      "fresh": [
+        {
+          "title": "2TC White Tower (2026) (remix)",
+          "author": "boz256",
+          "url": "https://aoe4guides.com/builds/opvB8fc82o1r8VYhTMTX",
+          "video": "https://www.youtube.com/watch?v=aRkeTDdkd4I",
+          "updated": "2026-12-05"
+        }
+      ]
     },
     "french": {
       "checkedBuild": 11308,
       "stale": true,
       "fresh": [
         {
-          "title": "FRENCH 3:40 HARRAS AND GET SECOND TC ALWAYS WIN",
-          "author": "mistiyos",
-          "url": "https://aoe4guides.com/builds/JI2UsEut9ZpF8PPwDUKE",
-          "updated": "2026-11-18"
-        },
-        {
           "title": "French Fast Wheelbarrow Knights",
           "author": "green__grove",
           "url": "https://aoe4guides.com/builds/YVcItB749FLN46Nch17V",
           "video": "https://www.youtube.com/watch?v=NoD2EgOtENs",
           "updated": "2026-11-27"
+        },
+        {
+          "title": "FRENCH 3:40 HARRAS AND GET SECOND TC ALWAYS WIN",
+          "author": "mistiyos",
+          "url": "https://aoe4guides.com/builds/JI2UsEut9ZpF8PPwDUKE",
+          "updated": "2026-11-18"
         }
       ]
     },
@@ -179,6 +188,18 @@
           "author": "Ginngerninja07",
           "url": "https://aoe4guides.com/builds/Z1QyLD7I3hTKmmtBuIsc",
           "updated": "2026-11-20"
+        },
+        {
+          "title": "KT feudal (Horse, Archer)",
+          "author": "SeaBas",
+          "url": "https://aoe4guides.com/builds/V5lJZCp4UXBNlcyJP6rL",
+          "updated": "2026-12-09"
+        },
+        {
+          "title": "1TC Agression with healing",
+          "author": "SeaBas",
+          "url": "https://aoe4guides.com/builds/zNZRojvn49tWJ9xLViGt",
+          "updated": "2026-12-09"
         }
       ]
     },
@@ -199,6 +220,13 @@
       "checkedBuild": 11308,
       "stale": true,
       "fresh": [
+        {
+          "title": "Beasty's Malian 2TC Cow Boom into Farimba",
+          "author": "DopeLamar",
+          "url": "https://aoe4guides.com/builds/tNDVujgefC3oZCqUVifk",
+          "video": "https://www.youtube.com/watch?v=L79ZNBA3RbQ",
+          "updated": "2026-12-08"
+        },
         {
           "title": "Mali for Reeve Overlay",
           "author": "kndhvh",
@@ -344,6 +372,12 @@
           "author": "mrpinstripesuit",
           "url": "https://aoe4guides.com/builds/3IsD9WKQYqBQflWkSyZN",
           "updated": "2026-11-12"
+        },
+        {
+          "title": "Solid Feudal Peak",
+          "author": "PregnantWoman",
+          "url": "https://aoe4guides.com/builds/LcxV43ZACcm4k7P5OCxP",
+          "updated": "2026-12-01"
         }
       ]
     }
