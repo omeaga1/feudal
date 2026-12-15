@@ -1,6 +1,6 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2026-12-13T23:09:07.666Z",
+  "checkedAt": "2026-12-15T04:04:43.213Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -354,11 +354,10 @@
           "updated": "2026-11-12"
         },
         {
-          "title": "2TC Fast Castle - Vikings - Swaggy Professor",
-          "author": "Krayt",
-          "url": "https://aoe4guides.com/builds/o2p2pU3NdBy8bxvtx209",
-          "video": "https://www.youtube.com/watch?v=zHsi3mVJg3Y",
-          "updated": "2026-11-05"
+          "title": "Vikingos Para Showun",
+          "author": "Noble",
+          "url": "https://aoe4guides.com/builds/jCtmLPJvfHozv8mVKYun",
+          "updated": "2026-12-11"
         }
       ]
     },
@@ -374,16 +373,16 @@
           "updated": "2026-11-29"
         },
         {
-          "title": "zhu xi no pro scouts all in",
-          "author": "mrpinstripesuit",
-          "url": "https://aoe4guides.com/builds/3IsD9WKQYqBQflWkSyZN",
-          "updated": "2026-11-12"
-        },
-        {
           "title": "Solid Feudal Peak",
           "author": "PregnantWoman",
           "url": "https://aoe4guides.com/builds/LcxV43ZACcm4k7P5OCxP",
           "updated": "2026-12-01"
+        },
+        {
+          "title": "zhu xi no pro scouts all in",
+          "author": "mrpinstripesuit",
+          "url": "https://aoe4guides.com/builds/3IsD9WKQYqBQflWkSyZN",
+          "updated": "2026-11-12"
         }
       ]
     }
