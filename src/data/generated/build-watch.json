@@ -1,6 +1,6 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2026-12-16T03:13:06.437Z",
+  "checkedAt": "2026-12-17T14:38:17.035Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -50,6 +50,12 @@
           "url": "https://aoe4guides.com/builds/HoGeb5XMQoOT3UIHWI0U",
           "video": "https://www.youtube.com/watch?v=0GcfJpg02fY",
           "updated": "2026-11-19"
+        },
+        {
+          "title": "Pro-Scouts Late 2026 Patch",
+          "author": "Jitterbug",
+          "url": "https://aoe4guides.com/builds/rO9CVT0obHv1HrrBLd4M",
+          "updated": "2026-12-14"
         }
       ]
     },
@@ -114,6 +120,12 @@
       "stale": true,
       "fresh": [
         {
+          "title": "earls guard ",
+          "author": "Foxout",
+          "url": "https://aoe4guides.com/builds/kX8aTwrNcXLLLHk47coO",
+          "updated": "2026-12-10"
+        },
+        {
           "title": "Lancaster Castle Cheese (Swaggy Professor)",
           "author": "Spinosnorus",
           "url": "https://aoe4guides.com/builds/xT4lk61plIzPr8mVqvAC",
@@ -125,13 +137,6 @@
           "author": "LMB",
           "url": "https://aoe4guides.com/builds/foGVfcFxPwolz7ELPcA3",
           "video": "https://www.youtube.com/watch?v=Lkf9Ojbvp4o",
-          "updated": "2026-11-02"
-        },
-        {
-          "title": "HOL 1 Manor Feudal Units Spam",
-          "author": "LMB",
-          "url": "https://aoe4guides.com/builds/NmPzlDan1yiWJmGz1Dys",
-          "video": "https://www.youtube.com/watch?v=w16nLsWBjxo",
           "updated": "2026-11-02"
         }
       ]
