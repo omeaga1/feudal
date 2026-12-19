@@ -1,6 +1,6 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2026-12-17T14:38:17.035Z",
+  "checkedAt": "2026-12-19T13:36:19.468Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -45,17 +45,17 @@
       "stale": true,
       "fresh": [
         {
+          "title": "Pro-Scouts Late 2026 Patch",
+          "author": "Jitterbug",
+          "url": "https://aoe4guides.com/builds/rO9CVT0obHv1HrrBLd4M",
+          "updated": "2026-12-14"
+        },
+        {
           "title": "rush chuko nu ",
           "author": "Kygnon",
           "url": "https://aoe4guides.com/builds/HoGeb5XMQoOT3UIHWI0U",
           "video": "https://www.youtube.com/watch?v=0GcfJpg02fY",
           "updated": "2026-11-19"
-        },
-        {
-          "title": "Pro-Scouts Late 2026 Patch",
-          "author": "Jitterbug",
-          "url": "https://aoe4guides.com/builds/rO9CVT0obHv1HrrBLd4M",
-          "updated": "2026-12-14"
         }
       ]
     },
@@ -237,15 +237,7 @@
     "mongols": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": [
-        {
-          "title": "Copy - 4:30 Feudal Rush Mongol",
-          "author": "Lorde Ly",
-          "url": "https://aoe4guides.com/builds/ALGIbwqnF3QtIgPjYvmH",
-          "video": "https://www.youtube.com/watch?v=vn52vRaBJnU",
-          "updated": "2026-12-02"
-        }
-      ]
+      "fresh": []
     },
     "order_of_the_dragon": {
       "checkedBuild": 11308,
