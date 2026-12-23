@@ -1,11 +1,19 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2026-12-22T15:19:01.952Z",
+  "checkedAt": "2026-12-23T15:14:05.741Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": []
+      "fresh": [
+        {
+          "title": "Abba Jeando",
+          "author": "Xodus",
+          "url": "https://aoe4guides.com/builds/VZRarnhPihZnx7QD9UYh",
+          "video": "https://www.youtube.com/watch?v=8tAgbXGdNYQ",
+          "updated": "2026-11-07"
+        }
+      ]
     },
     "ayyubids": {
       "checkedBuild": 11308,
@@ -133,10 +141,10 @@
           "updated": "2026-11-26"
         },
         {
-          "title": "HOL 1 Manor FC",
+          "title": "HOL 1 Manor Feudal Units Spam",
           "author": "LMB",
-          "url": "https://aoe4guides.com/builds/foGVfcFxPwolz7ELPcA3",
-          "video": "https://www.youtube.com/watch?v=Lkf9Ojbvp4o",
+          "url": "https://aoe4guides.com/builds/NmPzlDan1yiWJmGz1Dys",
+          "video": "https://www.youtube.com/watch?v=w16nLsWBjxo",
           "updated": "2026-11-02"
         }
       ]
@@ -176,7 +184,15 @@
     "jin_dynasty": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": []
+      "fresh": [
+        {
+          "title": "Jin Castle from Swaggy Professor",
+          "author": "Lancaster 2tc fc",
+          "url": "https://aoe4guides.com/builds/2hX1DgaRM8vY5sLYFeq6",
+          "video": "https://www.youtube.com/watch?v=XF6du6yRz3E",
+          "updated": "2026-12-20"
+        }
+      ]
     },
     "knights_templar": {
       "checkedBuild": 11308,
