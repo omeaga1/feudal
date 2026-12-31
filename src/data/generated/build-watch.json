@@ -1,6 +1,6 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2026-12-30T15:35:03.743Z",
+  "checkedAt": "2026-12-31T15:46:13.729Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -70,7 +70,15 @@
     "delhi_sultanate": {
       "checkedBuild": 11308,
       "stale": true,
-      "fresh": []
+      "fresh": [
+        {
+          "title": "(FR)  Fast Age III",
+          "author": "KoiA",
+          "url": "https://aoe4guides.com/builds/dAEgep6X3jdmMeRxWsAz",
+          "video": "https://www.youtube.com/watch?v=aNum-uGF39Y",
+          "updated": "2026-12-28"
+        }
+      ]
     },
     "english": {
       "checkedBuild": 11308,
@@ -222,6 +230,13 @@
           "author": "SeaBas",
           "url": "https://aoe4guides.com/builds/V5lJZCp4UXBNlcyJP6rL",
           "updated": "2026-12-09"
+        },
+        {
+          "title": "2TC Infantry focus - Hospitaller->Angevin",
+          "author": "Munchy",
+          "url": "https://aoe4guides.com/builds/8fgG1h1VxoPrwdH3wf2d",
+          "video": "https://www.youtube.com/watch?v=f08OZ4NWFi8",
+          "updated": "2026-12-24"
         }
       ]
     },
