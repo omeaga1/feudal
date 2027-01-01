@@ -1,6 +1,6 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2026-12-31T15:46:13.729Z",
+  "checkedAt": "2027-01-01T16:05:46.818Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -103,12 +103,6 @@
           "url": "https://aoe4guides.com/builds/YVcItB749FLN46Nch17V",
           "video": "https://www.youtube.com/watch?v=NoD2EgOtENs",
           "updated": "2026-11-27"
-        },
-        {
-          "title": "FRENCH 3:40 HARRAS AND GET SECOND TC ALWAYS WIN",
-          "author": "mistiyos",
-          "url": "https://aoe4guides.com/builds/JI2UsEut9ZpF8PPwDUKE",
-          "updated": "2026-11-18"
         }
       ]
     },
@@ -205,13 +199,6 @@
           "url": "https://aoe4guides.com/builds/2hX1DgaRM8vY5sLYFeq6",
           "video": "https://www.youtube.com/watch?v=XF6du6yRz3E",
           "updated": "2026-12-26"
-        },
-        {
-          "title": "Maly Libi Feudal",
-          "author": "Bittersteel",
-          "url": "https://aoe4guides.com/builds/HMUYcagWcY9m35Lp1eS7",
-          "video": "https://www.youtube.com/watch?v=TX-3e51mTCk",
-          "updated": "2026-12-26"
         }
       ]
     },
@@ -226,17 +213,17 @@
           "updated": "2026-11-20"
         },
         {
-          "title": "KT feudal (Horse, Archer)",
-          "author": "SeaBas",
-          "url": "https://aoe4guides.com/builds/V5lJZCp4UXBNlcyJP6rL",
-          "updated": "2026-12-09"
-        },
-        {
           "title": "2TC Infantry focus - Hospitaller->Angevin",
           "author": "Munchy",
           "url": "https://aoe4guides.com/builds/8fgG1h1VxoPrwdH3wf2d",
           "video": "https://www.youtube.com/watch?v=f08OZ4NWFi8",
           "updated": "2026-12-24"
+        },
+        {
+          "title": "KT feudal (Horse, Archer)",
+          "author": "SeaBas",
+          "url": "https://aoe4guides.com/builds/V5lJZCp4UXBNlcyJP6rL",
+          "updated": "2026-12-09"
         }
       ]
     },
@@ -265,6 +252,12 @@
           "updated": "2026-12-08"
         },
         {
+          "title": "Malian FC into Javelineer mass",
+          "author": "SciFiSimon",
+          "url": "https://aoe4guides.com/builds/E5yWMhA3Rsv7bCUOKokp",
+          "updated": "2026-12-30"
+        },
+        {
           "title": "Mali for Reeve Overlay",
           "author": "kndhvh",
           "url": "https://aoe4guides.com/builds/hXttcVQcMxTniZjgS79s",
@@ -284,7 +277,7 @@
         {
           "title": "Ootd feudal rush proxy barracks",
           "author": "psilocybee",
-          "url": "https://aoe4guides.com/builds/h0PFP06M3krB1KFvsByE",
+          "url": "https://aoe4guides.com/builds/BnhtOSSUVTxr4NfQYt9X",
           "updated": "2026-11-01"
         }
       ]
@@ -297,7 +290,7 @@
           "title": "Ottoman Team Guide (Land)",
           "author": "saintjarvis",
           "url": "https://aoe4guides.com/builds/LE9W78h2SbeOY8kdBhm2",
-          "updated": "2026-12-30"
+          "updated": "2026-12-31"
         },
         {
           "title": "Ottomans 1-3-1-1",
