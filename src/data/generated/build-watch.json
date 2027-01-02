@@ -1,6 +1,6 @@
 {
   "latestBuild": 12465,
-  "checkedAt": "2027-01-01T16:05:46.818Z",
+  "checkedAt": "2027-01-02T14:49:55.272Z",
   "civs": {
     "abbasid_dynasty": {
       "checkedBuild": 11308,
@@ -64,6 +64,12 @@
           "author": "Jitterbug",
           "url": "https://aoe4guides.com/builds/rO9CVT0obHv1HrrBLd4M",
           "updated": "2026-12-14"
+        },
+        {
+          "title": "Chinese vs Malians | 2 TC Song, simple rallies",
+          "author": "a2hu",
+          "url": "https://aoe4guides.com/builds/LIVrjOrNij0LSeJXemGL",
+          "updated": "2026-12-12"
         }
       ]
     },
@@ -236,6 +242,12 @@
           "author": "GAMREEP",
           "url": "https://aoe4guides.com/builds/4uJ2iU656lf56fDDbgwC",
           "video": "https://www.youtube.com/watch?v=GIErhV3Eeys",
+          "updated": "2026-11-14"
+        },
+        {
+          "title": "VortiX - Rush féodal Gardes varègues (FR) (remix)",
+          "author": "GAMREEP",
+          "url": "https://aoe4guides.com/builds/G6M7FGhiHGQ5NQoq5aQv",
           "updated": "2026-11-14"
         }
       ]
